@@ -5,7 +5,7 @@
 **Self-Hosted Uptime Monitor berbasis Cloudflare Workers + Cloudflare D1 (Free Tier)**  
 Satu file `worker.js` — tanpa server, tanpa biaya bulanan, siap deploy sekali klik.
 
-[Deploy to Cloudflare Workers](https://www.google.com/search?q=https%3A%2F%2Fdeploy.workers.cloudflare.com%2F%3Furl%3Dhttps%3A%2F%2Fgithub.com%2FIzharDevelop%2FUptimeCf-Workers)
+[Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/?url=https://github.com/IzharDevelop/UptimeCf-Workers)
 
 
 
